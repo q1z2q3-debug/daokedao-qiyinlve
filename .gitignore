@@ -1,0 +1,6 @@
+dist/apk-qyl/build/
+dist/apk-qyl/app/build/
+dist/apk-qyl/app/src/main/assets/
+dist/apk-qyl/.debug.keystore
+*.idsig
+__pycache__/
